@@ -5,10 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>The Barter Society | Trade Skills. Build Connections.</title>
 
-    <meta name="description" content="Access thousands of dollars worth of professional services by bartering the skills you already have.">
+    <meta name="description" content="Access thousands of dollars worth of professional services by bartering the skills you already have. 1 week free trial.">
     <meta property="og:type" content="website">
     <meta property="og:title" content="The Barter Society | Trade Skills. Get More.">
-    <meta property="og:description" content="Trade your professional expertise with a monthly subscription instead of spending hard-earned cash.">
+    <meta property="og:description" content="Trade your professional expertise instead of spending hard-earned cash.">
     <meta property="og:image" content="https://thebartersociety.com/meta-preview.png">
     <meta name="twitter:card" content="summary_large_image">
 
@@ -356,8 +356,91 @@
             font-weight: 500;
         }
 
+        /* --- Subscription Section Styles --- */
+        .pricing {
+            padding: 80px 0;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .price-card {
+            padding: 45px 35px;
+            background: rgba(255, 255, 255, .04);
+            border: 1px solid rgba(255, 255, 255, .08);
+            border-radius: 28px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            transition: transform .3s ease, border-color .3s ease, box-shadow .3s ease;
+        }
+
+        .price-card:hover {
+            transform: translateY(-8px);
+            border-color: #8b5cf6;
+            box-shadow: 0 10px 35px rgba(139, 92, 246, 0.15);
+        }
+
+        .price-card.featured {
+            border: 1px solid #8b5cf6;
+            background: linear-gradient(135deg, rgba(147, 51, 234, 0.06), rgba(79, 70, 229, 0.06));
+        }
+
+        .price-card h3 {
+            font-size: 1.8rem;
+            font-weight: 800;
+            margin-bottom: 8px;
+        }
+
+        .price-card .cost {
+            font-size: 3.2rem;
+            font-weight: 900;
+            color: white;
+            margin: 20px 0;
+        }
+
+        .price-card .cost span {
+            font-size: 1.1rem;
+            color: #94a3b8;
+            font-weight: 500;
+        }
+
+        .price-features {
+            list-style: none;
+            padding: 0;
+            margin: 30px 0 35px;
+            color: #cbd5e1;
+            text-align: left;
+            display: inline-block;
+        }
+
+        .price-features li {
+            margin-bottom: 14px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 0.95rem;
+        }
+
+        .trial-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: linear-gradient(135deg, #a855f7, #4f46e5);
+            padding: 6px 14px;
+            border-radius: 999px;
+            font-size: 0.75rem;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            box-shadow: 0 4px 12px rgba(139, 92, 246, 0.2);
+        }
+
         .newsletter {
-            padding: 120px 0;
             text-align: center;
         }
 
@@ -421,8 +504,12 @@
                 grid-template-columns: repeat(2, 1fr);
             }
 
+            .pricing-grid {
+                grid-template-columns: 1fr;
+                max-width: 450px;
+            }
+
             .email-box {
-                flex-direction: column;
                 padding: 15px;
                 border-radius: 24px;
             }
@@ -465,7 +552,6 @@
             <div>
                 <div class="badge">
                     🚀 PRE-LAUNCH ACCESS NOW OPEN
-                     Apple Store launch coming soon
                 </div>
 
                 <h1>
@@ -477,7 +563,7 @@
                 <p>
                     The Barter Society is the future of professional networking and service exchange.
                     Access thousands of dollars worth of professional services by bartering the skills you already have.
-                    professional servicers can request optional tip.
+                    1 week free trial.
                 </p>
 
                 <form action="https://formsubmit.co/your-actual-email@domain.com" method="POST" class="email-box">
@@ -548,9 +634,11 @@
                     <p>Networking</p>
                 </div>
                 <div class="stat">
-                    <h2>Tier 1 $15 monthly subcriptions unlicensed servicers
-                    Tier 2 $30 monthly subscription for licensed servicers</h2>
-                    <p>sign up now for access to 1 week Free trial</p>
+                    <h2>Subscription based</h2>
+                    <p>Tier 1 $15 unlicensed services
+                            Tier 2 $30 licensed services
+                                monthly
+     </p>
                 </div>
                 <div class="stat">
                     <h2>∞</h2>
@@ -559,9 +647,44 @@
             </div>
         </section>
 
+        <section class="pricing">
+            <h2 class="section-title">Membership Tiers</h2>
+            <p class="section-sub">Start trading today. All plans include a 1-week free trial.</p>
+
+            <div class="pricing-grid">
+                <div class="price-card">
+                    <div class="trial-badge">1-Week Trial</div>
+                    <h3>Tier 1</h3>
+                    <p style="color: #94a3b8; font-size: 0.9rem; margin-top: 4px;">For non-license servicers</p>
+                    <div class="cost">$15<span>/month</span></div>
+                    <ul class="price-features">
+                        <li>🤝 Swap non-licensed skills easily</li>
+                        <li>🌐 Access standard community pool</li>
+                        <li>📱 Full profile customization</li>
+                        <li>🛡️ Encrypted secure chat channel</li>
+                    </ul>
+                    <a href="#waitlist" class="cta-btn" style="width: 100%; text-align: center;">Try Free For 1 Week</a>
+                </div>
+
+                <div class="price-card featured">
+                    <div class="trial-badge">1-Week Trial</div>
+                    <h3>Tier 2</h3>
+                    <p style="color: #94a3b8; font-size: 0.9rem; margin-top: 4px;">For elite scaling options</p>
+                    <div class="cost">$30<span>/month</span></div>
+                    <ul class="price-features">
+                        <li>💼 Premium commercial access</li>
+                        <li>🎖️ Verified professional platform token</li>
+                        <li>🚀 Automated peer matching priority</li>
+                        <li>📈 Dedicated business growth support</li>
+                    </ul>
+                    <a href="#waitlist" class="cta-btn" style="width: 100%; text-align: center;">Try Free For 1 Week</a>
+                </div>
+            </div>
+        </section>
+
         <section id="waitlist" class="newsletter">
             <div class="newsletter-box">
-                <h2>Join The Members Waitlist</h2>
+                <h2>Join The Founding Members Waitlist</h2>
                 <p style="color:#cbd5e1; margin-bottom:35px; line-height: 1.6;">
                     Get exclusive early access, beta invitations, launch updates,
                     and founder-only rewards before the app officially launches.
